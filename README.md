@@ -1,9 +1,6 @@
-# Free printable kaleidocycle
+# Free printables
 
-A paper ring that turns inside out and shows four pictures. Print, color, cut, fold.
+- Reading log 2027 (52 books to color, log, year view): https://hoaidoanhkd.github.io/paper/reading-log/
+- Kaleidocycle (flextangle) template: https://hoaidoanhkd.github.io/paper/kaleidocycle/
 
-Page and free PDF (A4 and US Letter): https://hoaidoanhkd.github.io/paper/kaleidocycle/
-
-The shape was checked with a computer model and has not yet been test-built on paper. If yours does not turn, please open an issue.
-
-You may print the free page for yourself or your own classes. Please link to the page instead of re-uploading the file. The pictures are drawn by geometry code written with AI assistance.
+PDF, A4 and US Letter. The pages are generated with code, with AI assistance, and have not been tested by people. Print them for yourself or your own classes, and link to the page instead of re-uploading the files.
