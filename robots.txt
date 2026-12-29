@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /paper/
+Sitemap: https://hoaidoanhkd.github.io/paper/sitemap.xml
